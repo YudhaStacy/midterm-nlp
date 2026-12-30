@@ -104,6 +104,6 @@ DATASET: [kaggle.com/indonesian-fact-and-hoax-political-news](https://www.kaggle
 ## 9. Keterbatasan
 
 - Prediksi didasarkan pada pola kata dari data latih, bukan pemeriksaan fakta.
-- Rentan waktu dataset berikisar dari 2021-2023
+- Rentan waktu dataset berikisar dari 2017-2023
 - Panjang teks kelas hoax dan fakta berbeda, kelas hoax relatif lebih pendek dari kelas fakta
 - Jumlah kelas tidak seimbang
