@@ -1,0 +1,16 @@
+{
+    "model_version": "v1",
+    "model_name": "SVM LinearSVC (C=1.0)",
+    "seed": 42,
+    "tfidf_config": {
+        "max_features": 5000,
+        "ngram_range": [
+            1,
+            2
+        ]
+    },
+    "label_map": {
+        "0": "Fakta",
+        "1": "Hoaks"
+    }
+}
