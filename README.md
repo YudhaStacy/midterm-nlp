@@ -50,7 +50,7 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-## 3. Mengunduh dan Memuat Model
+## Mengunduh dan Memuat Model
 
 Model tersimpan di folder `models/` sebagai berkas biasa.
 
@@ -67,7 +67,7 @@ df_all["clean_text"] = df_all["clean_text"].astype(str)
 ```
 
 
-## 4. Menjalankan Aplikasi
+## Menjalankan Aplikasi
 
 Tidak perlu pelatihan ulang. jalankan perintah berikut dan `http://localhost:8501` akan otomatis terbuka pada browser.
 
@@ -75,18 +75,18 @@ Tidak perlu pelatihan ulang. jalankan perintah berikut dan `http://localhost:850
 streamlit run app.py
 ```
 
-## 5. Contoh Input dan Output
+## Contoh Input dan Output
 
 ![Example I/O](image.png)
 
-## 6. Versi Model dan Riwayat Perubahan
+## Versi Model dan Riwayat Perubahan
 
 | Versi | Perubahan | Model Terbaik |
 |---|---|---|
 | v1 | dataset di *preprocesing* penuh | SVM Linear SVC (c=1.0)| 
 | v2 | dataset tidak melalui penghapusan angka dan *casfolding* | Logistic Regression (c=10) |
 
-## 7. Pelatihan Ulang (Opsional)
+## Pelatihan Ulang (Opsional)
 
 Hanya diperlukan untuk membuat model baru. Data harus disiapkan sendiri di folder `RAW/` karena tidak disertakan.
 
@@ -95,13 +95,13 @@ python preprocessing.py
 python train.py
 ```
 
-## 8. Sumber, Lisensi, dan Data
+## Sumber, Lisensi, dan Data
 
 **Sumber data:**
 
 DATASET: [kaggle.com/indonesian-fact-and-hoax-political-news](https://www.kaggle.com/datasets/linkgish/indonesian-fact-and-hoax-political-news?select=RAW)
 
-## 9. Keterbatasan
+## Keterbatasan
 
 - Prediksi didasarkan pada pola kata dari data latih, bukan pemeriksaan fakta.
 - Rentan waktu dataset berikisar dari 2017-2023
